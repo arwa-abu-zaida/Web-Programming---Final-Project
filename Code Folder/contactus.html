@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا</title>
+    <link rel="icon" type="images/x-icon" href="images/logo.png" />
+    <!-- Font Link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- Style Links -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="/css/darkmode.css">
+    <!-- JavaScript Link -->
+    <script src="javascript/contactus-script.js"></script>
+</head>
+
+<body class="contactus-body">
+    <!-- Header Section -->
+    <header>
+        <section class="title-container">
+            <a href="homepage.html"><img src="images/logo.png" alt="Site logo" width="50" height="50" /></a>
+            <h1>منصة التعليم الالكتروني</h1>
+        </section>
+        <nav class="nav-container">
+            <ul>
+                <ul>
+                    <li><a href="homepage.html">الصفحة الرئيسية</a></li>
+                    <li><a href="singup.html">تسجيل</a></li>
+                    <li><a href="#">تواصل معنا</a></li>
+                    <li><button id="dark_mode-button" onclick="changeColor()">الوضع الليلي</button></li>
+                </ul>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contactus-main">
+        <h3>تواصل معنا</h3>
+        <p>
+            يمكنك التواصل معنا عبر وسائل التواصل الاجتماعي، أو عن طريق إرسال رسالة في الصندوق أدناه.<br> نسعى لحسن ظنكم.
+        </p>
+
+        <!-- Form Section -->
+        <div class="cointiner">
+            <section class="form-section" id="form">
+                <form action="#" method="get">
+                    <label>الاسم</label>
+                    <input type="text" name="name" placeholder="اسمك" required><br><br>
+
+                    <label>عنوان البريد</label>
+                    <input type="email" name="email" placeholder="البريد الإلكتروني" required><br><br>
+
+                    <label>الموضوع</label>
+                    <input type="text" name="subject" placeholder="موضوع الرسالة" required><br><br>
+
+                    <label>الرسالة</label>
+                    <textarea name="message" rows="5" cols="30" placeholder="ادخل ملاحظاتك" required></textarea><br><br>
+
+                    <button type="submit">إرسال</button>
+                </form>
+            </section>
+            <!-- Google Map Section -->
+            <section class="map-section" id="map">
+                <h3>مواقعنا على الخريطة</h3>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3400.5978834605503!2d34.5093914!3d31.535202499999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x150281e06d3e58d1%3A0x7e0a71b7ec6fb299!2z2KfZhNmF2LPYqti02YHZiSDYp9mE2KfZhtiv2YjZhtmK2LPZig!5e0!3m2!1sar!2s!4v1750725882515!5m2!1sar!2s"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-section">
+            <div class="info-sections">
+
+                <!-- Quik Links Section -->
+                <div class="quik-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="homepage.html">الصفحة الرئيسية</a></li>
+                        <li><a href="singup.html">صفحة التسجيل</a></li>
+                        <li><a href="#form">صندوق الرسائل</a></li>
+                        <li><a href="#map">موقعنا على الخريطة</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social Media Links -->
+                <div class="socialMedia">
+                    <h3>مواقع التواصل الاجتماعي</h3>
+                    <ul>
+                        <li><a href="https://www.facebook.com/share/1BRRZCeAJW/">فيسبوك</a></li>
+                        <li><a href="https://wa.me/qr/Y6G3JQKWFJQ3H1">واتساب</a></li>
+                        <li><a href="https://www.instagram.com/_a2.08_?igsh=dTBkbGw1OGszNXEz">انستقرام</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact">
+                    <h3>تواصل معنا</h3>
+                    <ul>
+                        <li><a href="https://maps.app.goo.gl/hQkPT61SAu4GY7xD6" target="_blank">
+                                شارع بيت لاهيا العام، مقابل مستشفى الاندونيسي
+                            </a></li>
+                        <li id="phone-num"><a href="tel:+970567148142">
+                                +972 56 714 6148
+                            </a></li>
+                        <li><a href="mailto:arwa408661163@gmail.com">
+                                e-learningkids@company.com
+                            </a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr />
+
+            <div class="rights">
+                <!-- Copyright -->
+                <div class="copy-rights">
+                    <p>&copy; منصة التعليم الالكتروني - جميع الحقوق محفوظة <span id="year">2025</span></p>
+                </div>
+                <!-- This empty div just for format the footer -->
+                <div></div>
+                <!-- Privacy Policy -->
+                <div class="use-police">
+                    <a href="#"> سياسة الاستخدام</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Boutton T o Scroll Up -->
+        <button id="top" onclick="goToTop()">UP</button>
+    </footer>
+</body>
+
+</html>

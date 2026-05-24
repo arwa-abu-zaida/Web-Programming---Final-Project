@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تسجيل طالب جديد</title>
+  <link rel="icon" type="images/x-icon" href="images/logo.png" />
+  <!-- Font Link -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
+    rel="stylesheet">
+  <!-- Style Links -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="/css/darkmode.css">
+  <!-- JavaScript Link -->
+  <script src="javascript/singup-script.js"></script>
+
+</head>
+
+<body class="singup-body">
+  <!-- Header Section -->
+  <header>
+    <section class="title-container">
+      <a href="homepage.html"><img src="images/logo.png" alt="Site logo" width="50" height="50" /></a>
+      <h1>منصة التعليم الالكتروني</h1>
+    </section>
+    <!-- Dark Mode Button -->
+    <button id="dark_mode-button" onclick="changeColor()" style="float: left;">الوضع الليلي</button></li>
+  </header>
+
+  <!-- Form Section -->
+  <main class="singup-main">
+    <section>
+      <h2>سجل في منصتنا ليصلك كل جديد عن تعليمك</h2>
+      <form action="homepage.html" method="get" id="form" onsubmit="return passwordisValid()">
+
+        <label>الاسم رباعي</label>
+        <input class="input-type" type="text" name="fullname" placeholder="اسمك كامل" required /><br /><br />
+
+        <label>عنوان البريد</label>
+        <input class="input-type" id="email" type="email" name="email" placeholder="البريد الالكتروني " /><br /><br />
+
+        <label>كلمة المرور</label>
+        <input class="input-type" type="password" name="password" id="password" placeholder="كلمة المرور"
+          required /><br /><br />
+        <label>تأكيد كلمة المرور</label>
+        <input class="input-type" type="password" name="confirm_password" id="confirm_password"
+          placeholder="تأكيد كلمة المرور" required /><br /><br />
+
+        <label class="gender">الجنس :</label>
+        <input class="check-type" type="radio" name="gender" value="male" required />ذكر
+        <input class="check-type" type="radio" name="gender" value="female" />انثى<br /><br />
+
+        <input class="check-type" type="checkbox" name="terms" required>أوافق على القوانين والشروط<br /><br />
+
+        <button type="submit" onclick="return isValid()">تسجيل</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-section">
+      <div class="info-sections">
+
+        <!-- Quik Links Section -->
+        <div class="quik-links">
+          <h3>روابط سريعة</h3>
+          <ul>
+            <li><a href="homepage.html">الصفحة الرئيسية</a></li>
+            <li><a href="contactus.html">صفحة التواصل</a></li>
+            <li><a href="#form">صندوق التسجيل</a></li>
+          </ul>
+        </div>
+
+        <!-- Social Media Links -->
+        <div class="socialMedia">
+          <h3>مواقع التواصل الاجتماعي</h3>
+          <ul>
+            <li><a href="https://www.facebook.com/share/1BRRZCeAJW/">فيسبوك</a></li>
+            <li><a href="https://wa.me/qr/Y6G3JQKWFJQ3H1">واتساب</a></li>
+            <li><a href="https://www.instagram.com/_a2.08_?igsh=dTBkbGw1OGszNXEz">انستقرام</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="contact">
+          <h3>تواصل معنا</h3>
+          <ul>
+            <li><a href="https://maps.app.goo.gl/hQkPT61SAu4GY7xD6" target="_blank">
+                شارع بيت لاهيا العام، مقابل مستشفى الاندونيسي
+              </a></li>
+            <li id="phone-num"><a href="tel:+970567148142">
+                +972 56 714 6148
+              </a></li>
+            <li><a href="mailto:arwa408661163@gmail.com">
+                e-learningkids@company.com
+              </a></li>
+          </ul>
+        </div>
+      </div>
+      <hr />
+
+      <div class="rights">
+        <!-- Copyright -->
+        <div class="copy-rights">
+          <p>
+            &copy; منصة التعليم الالكتروني - جميع الحقوق محفوظة <span id="year">2025</span>
+          </p>
+        </div>
+        <div></div>
+        <!-- Privacy Policy -->
+        <div class="use-police">
+          <a href="#"> سياسة الاستخدام</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Boutton T o Scroll Up -->
+    <button id="top" onclick="goToTop()">UP</button>
+  </footer>
+</body>
+
+</html>

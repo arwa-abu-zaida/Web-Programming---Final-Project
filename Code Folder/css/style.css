@@ -1,0 +1,636 @@
+/* General Styling (Applies to All Pages) */
+/* 
+    تنسيق عام بينطبق على كل الصفحات
+    تنسيق للعناوين والفقرة والروابط والأزرار والصور والقوائم
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Tajawal', Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+a:hover {
+    font-weight: bold;
+    text-decoration: underline;
+    text-decoration-color: #0d9488;
+    cursor: pointer;
+
+}
+
+p {
+    color: #000;
+}
+
+img {
+    display: inline;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    display: inline;
+}
+
+button {
+    font-family: inherit;
+    background-color: #0d9488;
+    font-weight: bold;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    padding: 10px 12px;
+    border-radius: 15px;
+}
+
+button:hover {
+    background-color: #12a397;
+}
+
+/* Header Styling (Applies to Header of All Pages) */
+/* تنسيق لقسم الهيد لكل الصفحات (العنوان + شريط التنقل) */
+header {
+    background: linear-gradient(135deg, #e0f7fa 0%, #b2ebf2 50%, #80deea 100%);
+    width: 100%;
+    height: 90px;
+    padding: 10px 20px;
+    overflow: hidden;
+    padding-top: 20px;
+    vertical-align: middle;
+}
+
+.title-container {
+    display: inline;
+    float: right;
+}
+
+.title-container h1,
+img {
+    vertical-align: middle;
+}
+
+.title-container h1 {
+    display: inline;
+}
+
+.title-container img {
+    width: 40px;
+    height: auto;
+    margin-left: 8px;
+}
+
+.nav-container {
+    float: left;
+    display: inline;
+    height: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.nav-container ul li {
+    margin-left: 15px;
+}
+
+.nav-container a {
+    color: #000;
+    font-size: 15px;
+}
+
+/* Homepage Styling (homepage.html) */
+/* Welcome Section on Home Page Styling */
+/* تنسيق لقسم الترحيب في الصفحة الرئيسية */
+
+.welcome-section {
+    background: linear-gradient(135deg, #e0f7fa 0%, #b2ebf2 50%, #80deea 100%);
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.right-section,
+.left-section {
+    flex: 1;
+    margin-right: 10px;
+}
+
+.right-section h1 {
+    margin-bottom: 7px;
+    text-align: right;
+    font-size: 35px;
+    color: #333;
+}
+
+.right-section p {
+    text-align: right;
+    line-height: 1.6;
+    color: #555;
+}
+
+.left-section img {
+    max-width: 90%;
+    height: auto;
+    display: block;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 30px;
+}
+
+/* Image Section on Home Page Styling */
+/* تنسيق قسم الصور في الصفحة الرئيسية */
+.image-section {
+    text-align: center;
+    padding: 40px;
+    background-color: #f9f9f9;
+}
+
+.image-section h2 {
+    font-size: 30px;
+}
+
+.stage {
+    background-color: #e9e9e9;
+    width: 80%;
+    padding: 20px;
+    border-radius: 20px;
+    margin: 0 auto;
+    margin-top: 20px;
+
+}
+
+.stage h3 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.stage p {
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.grades-container {
+    text-align: center;
+}
+
+.grade {
+    display: inline-block;
+    width: 140px;
+    margin: 10px;
+    vertical-align: top;
+    text-align: center;
+}
+
+.grade img {
+    max-height: 150px;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.grade h4 {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+    cursor: pointer;
+}
+
+.grade h4:hover {
+    cursor: pointer;
+    color: #00adee;
+    font-weight: 800;
+}
+
+/* Information Section Styling */
+/* تنسيق قسم المعلومات في الصفحة الرئيسية */
+.abctract {
+    text-align: center;
+    margin: 0 auto;
+    padding: 25px;
+    max-width: 80%;
+    width: 100%s;
+}
+
+.abctract h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.abctract p {
+    font-size: 20px;
+    color: #555;
+    line-height: 1.8;
+}
+
+/* Subjects Section Styling */
+/* تنسيق قسم المواد التعليمية في الصفحة الرئيسية */
+.subjects-section {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+}
+
+.subjects-section h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.subjects-section p {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+
+.subjects li {
+    display: inline-block;
+    vertical-align: middle;
+    width: 200px;
+    height: 200px;
+    margin: 15px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+.subjects li img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 12px;
+    display: inline-block;
+    text-align: center;
+}
+
+.subjects li h3 {
+    margin: 10px 0;
+    font-size: 18px;
+    color: #2a2a2a;
+    display: block;
+}
+
+.subjects li button {
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-weight: normal;
+    margin-bottom: 0;
+}
+
+/* Video Section Styling */
+/* تنسيق قسم الفيديو في الصفحة الرئيسية */
+.video {
+    text-align: center;
+    margin: 0 auto;
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+}
+
+.video h3 {
+    font-size: 30px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.video p {
+    font-size: 20px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Video iframe Styling */
+.video iframe {
+    max-width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer Styling */
+/* تنسيق قسم الفوتر لكل الصفحات */
+footer {
+    background-color: #1f2937;
+    padding: 30px 30px;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.footer-section {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.info-sections {
+    text-align: center;
+}
+
+.info-sections div {
+    display: inline-block;
+    width: 30%;
+    vertical-align: top;
+    text-align: right;
+    padding: 0 10px;
+}
+
+
+footer h3 {
+    margin-bottom: 6px;
+    color: #0d9488;
+}
+
+footer p,
+a,
+li {
+    color: #ccc;
+    font-size: 14px;
+}
+
+footer #phone-num {
+    direction: ltr;
+}
+
+footer li {
+    margin-bottom: 3px;
+    display: block;
+}
+
+
+footer hr {
+    border: 0;
+    border-top: 1px solid #555;
+    margin: 25px auto;
+    width: 90%;
+}
+
+.rights div {
+    display: block;
+    text-align: center;
+    padding: 0 10px;
+}
+
+.rights p,
+a {
+    font-size: 13px;
+    margin: 5px 0;
+    color: #b3b3b3;
+}
+
+/* TO TOP BUTTON Styling */
+/* تنسيق الزر الي بينقلنا لاول الصفحة */
+#top {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Signup Page Styling (signup.html) */
+/* 
+    تنسيق صفحة التسجيل 
+    الهيد + الفوتر منسقين من قبل م بلزم نعيد تنسيقهم
+    بس بنسق قسم الميين (Main)
+*/
+/* Main Sction Styling */
+.singup-main {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #ececec;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.singup-main h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1f1f1f;
+}
+
+/* Singup Form Styling */
+/* هون تنسيق الفورم */
+.singup-main form {
+    text-align: right;
+}
+
+.singup-main form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #242424;
+}
+
+.singup-main .input-type {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.singup-main .gender {
+    display: inline;
+}
+
+.singup-main .check-type {
+    margin: 5px;
+}
+
+.singup-main form button {
+    display: block;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 20px auto 0;
+    font-size: 16px;
+}
+
+
+/* Contact Us Page Styling (contact.html) */
+/* 
+    تنسيق صفحة التواصل 
+    الهيد + الفوتر منسقين من قبل م بلزم نعيد تنسيقهم
+    بس بنسق قسم الميين (Main)
+*/
+/* Main Styling */
+.contactus-main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.contactus-main h3 {
+    font-size: 30px;
+    color: #000000;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.contactus-main p {
+    text-align: center;
+    font-size: 20px;
+    color: #585858;
+    margin-bottom: 30px;
+}
+
+.contactus-main .cointiner {
+    text-align: center;
+}
+
+.contactus-main .form-section {
+    display: inline-block;
+    vertical-align: top;
+    width: 50%;
+    margin: 10px;
+}
+
+/* Countact Us Form Styling */
+/* هون تنسيف فورم التواصل */
+.contactus-main form {
+    background-color: #ececec;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.contactus-main form label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+    text-align: right;
+}
+
+.contactus-main form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgb(204, 204, 204);
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    font-family: inherit;
+    text-align: right;
+}
+
+.contactus-main form textarea {
+    height: 150px;
+    width: 100%;
+    resize: none;
+}
+
+.contactus-main form button {
+    border: none;
+    color: #ffffff;
+    padding: 10px 30px;
+    border-radius: 8px;
+    font-size: 17px;
+    text-align: left;
+}
+
+/* Contact Us Map Styling */
+/* تنسيق الخريطة */
+.contactus-main .map-section h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #313131;
+    font-size: 30px;
+}
+
+.contactus-main .map-section iframe {
+    width: 75%;
+    height: 400px;
+    border-radius: 12px;
+    border: 1px solid #d7d7d7;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Arithmetic Operations Section Styling */
+/* تنسيق القسم الجديد , قسم العمليات الرياضية */
+.arithmetic_operations {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: white;
+}
+
+.arithmetic_operations h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.arithmetic_operations p {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+
+.arithmetic_operations input {
+    width: 120px;
+    border-radius: 15px;
+    font-family: inherit;
+    display: inline-block;
+    padding: 10px 15px;
+    text-align: center;
+    font-size: 20px;
+    vertical-align: middle;
+    margin-left: 10px;
+    border: 1px solid #707070;
+}
+
+.operations-continer li {
+    display: inline-block;
+    vertical-align: middle;
+    width: 200px;
+    height: 150px;
+    margin: 15px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.operations-continer li h3 {
+    margin: 10px 0;
+    font-size: 18px;
+    color: #2a2a2a;
+    display: block;
+}
+
+.operations-continer p {
+    margin: 10px 0px;
+    font-size: 20px;
+}
+
+.arithmetic_operations button {
+    padding: 10px 12px;
+    border-radius: 15px;
+    font-size: 15px;
+    margin-top: 10px;
+}

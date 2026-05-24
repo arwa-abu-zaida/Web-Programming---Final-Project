@@ -1,0 +1,72 @@
+/* Dark Mode Styling */
+/* When we click dark-mode-button this style will apper */
+/*
+    لما نضغط على زر الوضع الليلي هاد التنسيق بيظهر على الصفحات
+    هو تنسيق بس بيغير الوان الصفحة , م بيغير اشي بتنسيق الاقسام وهيك
+ */
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode a,
+body.dark-mode .map-section h3 {
+    color: white;
+}
+
+body.dark-mode p,
+body.dark-mode .singup-main label,
+body.dark-mode,
+.singup-main .check-type {
+    color: rgb(233, 232, 232);
+}
+
+body.dark-mode header,
+body.dark-mode .welcome-section {
+    background: linear-gradient(135deg, #164e63 0%, #0f766e 50%, #0d9488 100%);
+}
+
+body.dark-mode .image-section,
+body.dark-mode .subjects-section,
+body.dark-mode .video,
+.singup-body.dark-mode,
+.contactus-body.dark-mode {
+    background-color: #2a2a2a;
+}
+
+body.dark-mode .arithmetic_operations,
+body.dark-mode .information {
+    background-color: #404040;
+}
+
+body.dark-mode footer {
+    background-color: #334155;
+}
+
+body.dark-mode footer h3 {
+    color: #16d4c4;
+}
+
+body.dark-mode .stage,
+body.dark-mode .subjects li,
+body.dark-mode .singup-main,
+body.dark-mode .contactus-main form {
+    background-color: #404040;
+}
+
+body.dark-mode .operations-continer li {
+    background-color: #2a2a2a;
+}
+
+.singup-body.dark-mode input,
+.contactus-body.dark-mode input,
+.contactus-body.dark-mode textarea {
+    background-color: #808080;
+    border: 1px solid rgb(63, 63, 63);
+}
+
+.singup-body.dark-mode input::placeholder,
+.contactus-body.dark-mode input::placeholder,
+.contactus-body.dark-mode textarea::placeholder {
+    color: #dcd9d9;
+}
